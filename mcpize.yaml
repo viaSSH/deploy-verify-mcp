@@ -1,0 +1,13 @@
+version: 1
+name: deploy-verify-mcp
+description: |
+  Verify a deployment right after it ships: HTTP status and redirects,
+  TLS certificate expiry, DNS records, security headers, robots.txt and
+  sitemap, rolled into one PASS / WARN / FAIL verdict for coding agents.
+runtime: python
+entry: deploy_verify/__main__.py
+build:
+  install: pip install .
+startCommand:
+  type: http
+  command: deploy-verify-mcp-http
