@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.viaSSH/deploy-verify-mcp",
+  "description": "Verify a deployment right after it ships: URL, TLS expiry, DNS, security headers, robots/sitemap, PASS/WARN/FAIL verdict.",
+  "repository": {
+    "url": "https://github.com/viaSSH/deploy-verify-mcp",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "deploy-verify-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

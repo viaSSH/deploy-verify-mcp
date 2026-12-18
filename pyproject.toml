@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deploy-verify-mcp"
+version = "0.2.0"
+description = "MCP server that verifies a deployment right after it ships: URL, TLS, DNS, security headers, robots/sitemap."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["mcp", "deploy", "verification", "ssl", "dns", "security-headers"]
+dependencies = []
+
+[project.scripts]
+deploy-verify-mcp = "deploy_verify.server:main"
+deploy-verify-mcp-http = "deploy_verify.server:main_http"
+
+[tool.setuptools]
+packages = ["deploy_verify"]
